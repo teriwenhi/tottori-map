@@ -1,0 +1,93 @@
+.map-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+}
+
+.map-heading {
+  position: absolute;
+  z-index: 1;
+  top: 16px;
+  left: 16px;
+  max-width: min(320px, calc(100% - 88px));
+  padding: 14px 18px;
+  border: 1px solid rgb(23 32 51 / 10%);
+  border-radius: 12px;
+  background: rgb(255 255 255 / 95%);
+  box-shadow: 0 4px 16px rgb(23 32 51 / 12%);
+}
+
+.map-heading h1 {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.map-heading p {
+  margin: 4px 0 0;
+  color: #566174;
+  font-size: 0.875rem;
+}
+
+.place-popup {
+  max-width: 240px;
+  font-family: inherit;
+}
+
+.place-popup h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.place-popup p {
+  margin: 6px 0 0;
+  color: #566174;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.place-popup a {
+  display: inline-block;
+  margin-top: 8px;
+  color: #1d4ed8;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.place-popup a:hover,
+.place-popup a:focus-visible {
+  text-decoration: underline;
+}
+
+.place-marker {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  place-items: center;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: #efed4c;
+  box-shadow: 0 1px 5px rgb(23 32 51 / 45%);
+  cursor: pointer;
+}
+
+.place-marker--emoji {
+  width: 38px;
+  height: 38px;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.place-marker:focus-visible {
+  outline: 3px solid #172033;
+  outline-offset: 2px;
+}
