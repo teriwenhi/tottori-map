@@ -53,6 +53,18 @@
   line-height: 1.45;
 }
 
+.place-popup img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 8px;
+  border-radius: 4px;
+}
+
+.place-popup__notes {
+  overflow-wrap: anywhere;
+}
+
 .place-popup a {
   display: inline-block;
   margin-top: 8px;
@@ -90,4 +102,10 @@
 .place-marker:focus-visible {
   outline: 3px solid #172033;
   outline-offset: 2px;
+}
+
+.day-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }

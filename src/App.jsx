@@ -5,9 +5,12 @@ import './App.css';
 
 maplibregl.setWorkerUrl(maplibreWorkerUrl);
 
+
+
 function createPlacePopup(feature) {
   const [longitude, latitude] = feature.geometry.coordinates;
-  const { name, description, japanese_name } = feature.properties;
+  const { name, description, japanese_name, notes, notes_label, image } =
+    feature.properties;
   const content = document.createElement('div');
   content.className = 'place-popup';
 
@@ -25,6 +28,34 @@ function createPlacePopup(feature) {
     const details = document.createElement('p');
     details.textContent = description;
     content.append(details);
+  }
+
+  if (notes) {
+    const note = document.createElement('p');
+    note.className = 'place-popup__notes';
+
+    if (/^https?:\/\//i.test(notes)) {
+      const noteLink = document.createElement('a');
+      noteLink.href = notes;
+      noteLink.target = '_blank';
+      noteLink.rel = 'noopener noreferrer';
+      noteLink.textContent = notes_label || 'View note';
+      note.append(noteLink);
+    } else {
+      const label = document.createElement('strong');
+      label.textContent = `${notes_label || 'Note'}: `;
+      note.append(label);
+      note.append(document.createTextNode(notes));
+    }
+
+    content.append(note);
+  }
+
+  if (image) {
+    const img = document.createElement('img');
+    img.src = image;
+    img.alt = name || 'Unnamed place';
+    content.append(img);
   }
 
   const directions = document.createElement('a');
@@ -50,7 +81,8 @@ function addPlaceMarker(map, feature) {
   markerElement.setAttribute('aria-label', name || 'Unnamed place');
   markerElement.title = name || 'Unnamed place';
 
-  new maplibregl.Marker({ element: markerElement, anchor: 'center' })
+
+  return new maplibregl.Marker({ element: markerElement, anchor: 'center' })
     .setLngLat(feature.geometry.coordinates)
     .setPopup(createPlacePopup(feature))
     .addTo(map);
@@ -59,6 +91,16 @@ function addPlaceMarker(map, feature) {
 export default function App() {
   const mapContainer = useRef(null);
   const mapRef = useRef(null);
+  const markersRef = useRef([]);
+  const selectedDayRef = useRef('all');
+
+  function applyDayFilter(day) {
+    selectedDayRef.current = day;
+    markersRef.current.forEach(({ day: placeDay, marker }) => {
+      marker.getElement().style.display =
+        day === 'all' || String(placeDay) === day ? '' : 'none';
+    });
+  }
 
   useEffect(() => {
     if (mapRef.current) return undefined;
@@ -81,11 +123,14 @@ export default function App() {
           return response.json();
         })
         .then((places) => {
-          places.features.forEach((feature) => {
-            if (feature.geometry?.type === 'Point') {
-              addPlaceMarker(map, feature);
-            }
-          });
+          markersRef.current = places.features
+            .filter((feature) => feature.geometry?.type === 'Point')
+            .map((feature) => ({
+              day: feature.properties.day,
+              marker: addPlaceMarker(map, feature),
+            }));
+
+          applyDayFilter(selectedDayRef.current);
         })
         .catch((error) => {
           console.error('Unable to load places from /places.geojson.', error);
@@ -105,6 +150,19 @@ export default function App() {
       <header className="map-heading">
         <h1>Tottori Map</h1>
         <p>Explore places shared on the map.</p>
+        <label className="day-filter">
+          <span>Show places for </span>
+          <select
+            defaultValue="all"
+            aria-label="Filter places by trip day"
+            onChange={(event) => applyDayFilter(event.target.value)}
+          >
+            <option value="all">All days</option>
+            <option value="1">Day 1</option>
+            <option value="2">Day 2</option>
+          </select>
+        </label>
+
       </header>
       <div ref={mapContainer} className="map-container" aria-label="Map of places" />
     </main>

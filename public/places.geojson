@@ -5,13 +5,30 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [134.17434612766377, 35.530816314660825]
+      },
+      "properties": {
+        "name": "Tottori Airport",
+        "japanese_name": "鳥取空港",
+        "description": "Airport",
+        "notes": "https://www.city.tottori.lg.jp/uploaded/attachment/46393.pdf",
+        "notes_label": "周遊計程車",
+        "emoji": "✈️",
+        "day": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [134.2260593533466, 35.4961663053327]
       },
       "properties": {
         "name": "Tottori Green Hotel Morris",
         "japanese_name": "鳥取グリーンホテルモーリス",
         "description": "Hotel",
-        "emoji": "🏨"
+        "emoji": "🏨",
+        "day": 1
       }
     },
     {
@@ -24,7 +41,8 @@
         "name": "Kanimatsuba",
         "japanese_name": "かにまつば本店",
         "description": "Restaurant",
-        "emoji": "🦀"
+        "emoji": "🦀",
+        "day": 2
       }
     },
     {
@@ -37,7 +55,8 @@
         "name": "Tottori Sand Dunes",
         "japanese_name": "鳥取砂丘",
         "description": "Natural Landmark",
-        "emoji": "🐪"
+        "emoji": "🐪",
+        "day": 1
       }
     },
     {
@@ -50,7 +69,8 @@
         "name": "FukFuk",
         "japanese_name": "炭火焼き 福ふく",
         "description": "Restaurant",
-        "emoji": "🍖"
+        "emoji": "🍖",
+        "day": 1
       }
     },
     {
@@ -63,7 +83,8 @@
         "name": "Aeon",
         "japanese_name": "イオンスタイル鳥取駅南",
         "description": "Supermarket",
-        "emoji": "🛒"
+        "emoji": "🛒",
+        "day": 1
       }
     },
     {
@@ -76,7 +97,8 @@
         "name": "Kaiten Sushi Hokkaido - Ekinan",
         "japanese_name": "回転すし北海道 駅南店",
         "description": "Restaurant",
-        "emoji": "🍣"
+        "emoji": "🍣",
+        "day": 1
       }
     },
     {
@@ -89,7 +111,8 @@
         "name": "Don Quijote Tottori Main Store",
         "japanese_name": "ドン・キホーテ 鳥取本店",
         "description": "Convenience Store",
-        "emoji": "🛒"
+        "emoji": "🛒",
+        "day": 1
       }
     },
     {
@@ -102,7 +125,8 @@
         "name": "Hard Off Tottori",
         "japanese_name": "ハードオフ鳥取店",
         "description": "Second-hand Store",
-        "emoji": "🛍️"
+        "emoji": "🛍️",
+        "day": 1
       }
     },
     {
@@ -115,7 +139,8 @@
         "name": "Starbucks Coffee",
         "japanese_name": "スターバックスコーヒー",
         "description": "Coffee Shop",
-        "emoji": "☕"
+        "emoji": "☕",
+        "day": 1
       }
     },
     {
@@ -128,7 +153,8 @@
         "name": "TRUFFLE DONUT 鳥取本店",
         "japanese_name": "生ドーナツ",
         "description": "Donut Shop",
-        "emoji": "🍩"
+        "emoji": "🍩",
+        "day": 1
       }
     },
     {
@@ -141,7 +167,8 @@
         "name": "Gelateria Tastokakeru",
         "japanese_name": "ジェラテリア タストカケル",
         "description": "Ice Cream Shop",
-        "emoji": "🍦"
+        "emoji": "🍦",
+        "day": 2
       }
     },
     {
@@ -154,7 +181,39 @@
         "name": "Takahama Café",
         "japanese_name": "タカハマカフェ",
         "description": "Café",
-        "emoji": "☕"
+        "emoji": "☕",
+        "day": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.75457695455236,35.49053219573917]
+      },
+      "properties": {
+        "name": "Yura Station",
+        "japanese_name": "由良駅",
+        "description": "Train Station",
+        "emoji": "🚅",
+        "day": 2,
+        "notes": "https://www.pref.tottori.lg.jp/secure/1170311/202612_4_conantrain_timetable.pdf",
+        "notes_label": "柯南列車時刻表",
+        "image": "/images/conan_timetable.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.76251230309916, 35.498249689620486]
+      },
+      "properties": {
+        "name": "Gosho Aoyama Manga Factory",
+        "japanese_name": "青山剛昌ふるさと館",
+        "description": "Manga Factory",
+        "emoji": "📚",
+        "day": 2
       }
     }
   ]
