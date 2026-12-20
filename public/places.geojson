@@ -21,6 +21,21 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [134.2260320427249, 35.49426702477737]
+      },
+      "properties": {
+        "name": "Tottori Station",
+        "japanese_name": "鳥取駅",
+        "description": "Train Station",
+        "emoji": "🚅",
+        "day": 1,
+        "notes": "鳥取＆松江鐵路周遊券"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [134.2260593533466, 35.4961663053327]
       },
       "properties": {
@@ -42,7 +57,8 @@
         "japanese_name": "かにまつば本店",
         "description": "Restaurant",
         "emoji": "🦀",
-        "day": 2
+        "day": 2,
+        "notes": "7PM Reservation"
       }
     },
     {
@@ -213,6 +229,48 @@
         "japanese_name": "青山剛昌ふるさと館",
         "description": "Manga Factory",
         "emoji": "📚",
+        "day": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.76251230309916, 35.498249689620486]
+      },
+      "properties": {
+        "name": "Kurayoshi White Wall Warehouses",
+        "japanese_name": "倉吉白壁土蔵群",
+        "description": "Historical landmark",
+        "emoji": "🏯",
+        "day": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.84131206417916, 35.43302442124681]
+      },
+      "properties": {
+        "name": "Tottori Prefectural Museum of Art",
+        "japanese_name": "鳥取県立美術館",
+        "description": "Museum",
+        "emoji": "🎨",
+        "day": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ 134.05201870924319, 35.51388493400306]
+      },
+      "properties": {
+        "name": "Yasaho Park Foot Bath",
+        "japanese_name": "ヤサホーパーク 足湯",
+        "description": "Foot bath",
+        "emoji": "♨️",
         "day": 2
       }
     }
