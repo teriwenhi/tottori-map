@@ -13,7 +13,7 @@ npm run dev
 
 Edit `public/places.geojson`. Each place is a GeoJSON `Point` with coordinates in
 `[longitude, latitude]` order and `name` and `description` properties. Add an
-optional `emoji` property to display an emoji marker instead of the default blue
+optional `emoji` property to display an emoji marker instead of the default yellow
 dot:
 
 ```json
@@ -32,4 +32,4 @@ dot:
 ```
 
 The map reads this file automatically and opens a popup when a marker is selected.
-Places without an `emoji` property use the default blue dot.
+Places without an `emoji` property use the default yellow dot.
