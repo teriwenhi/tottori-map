@@ -96,10 +96,26 @@ export default function App() {
 
   function applyDayFilter(day) {
     selectedDayRef.current = day;
+
     markersRef.current.forEach(({ day: placeDay, marker }) => {
       marker.getElement().style.display =
         day === 'all' || String(placeDay) === day ? '' : 'none';
     });
+
+    if (day === 'all') return;
+
+    const firstPlace = markersRef.current.find(
+      ({ day: placeDay }) => String(placeDay) === day,
+    );
+
+    if (firstPlace) {
+      const { lng, lat } = firstPlace.marker.getLngLat();
+      mapRef.current?.easeTo({
+        center: [lng, lat],
+        zoom: 14,
+        duration: 800,
+      });
+    }
   }
 
   useEffect(() => {
@@ -149,7 +165,7 @@ export default function App() {
     <main className="map-shell">
       <header className="map-heading">
         <h1>Tottori Map</h1>
-        <p>Explore places shared on the map.</p>
+        <p>Gotta go explore!</p>
         <label className="day-filter">
           <span>Show places for </span>
           <select
@@ -160,6 +176,9 @@ export default function App() {
             <option value="all">All days</option>
             <option value="1">Day 1</option>
             <option value="2">Day 2</option>
+            <option value="3">Day 3</option>
+            <option value="4">Day 4</option>
+            <option value="5">Day 5</option>
           </select>
         </label>
 
