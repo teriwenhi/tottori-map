@@ -273,6 +273,263 @@
         "emoji": "♨️",
         "day": 2
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.52997173681558, 35.3941262301602]
+      },
+      "properties": {
+        "name": "Daisen national park center",
+        "japanese_name": "大山国立公園センター",
+        "description": "Visitor center",
+        "emoji": "⛰️",
+        "day": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.53132569694915, 35.39188464514926]
+      },
+      "properties": {
+        "name": "Montbell",
+        "japanese_name": "モンベル 大山店",
+        "description": "Outdoor sports store",
+        "emoji": "🛍️",
+        "day": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.53910679749305, 35.38880770773484]
+      },
+      "properties": {
+        "name": "Ogamiyama Shrine Okunomiya",
+        "japanese_name": "大神山神社 奥宮",
+        "description": "Temple",
+        "emoji": "⛩️",
+        "day": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.53169685971193, 35.39273270458861]
+      },
+      "properties": {
+        "name": "大山参道市場 ",
+        "japanese_name": "モンベル・フレンドマーケット",
+        "description": "Souvenir store",
+        "emoji": "🍙",
+        "day": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.53169685971193, 35.39273270458861]
+      },
+      "properties": {
+        "name": "Daisenji Amidado",
+        "japanese_name": "大山寺阿弥陀堂イ",
+        "description": "Buddhist temple",
+        "emoji": "⛩️",
+        "day": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [133.33170492971706, 35.433314803200446]
+      },
+      "properties": {
+        "name": "Robata KABA yonago kakuban",
+        "japanese_name": "山陰海鮮 炉端かば 米子角盤町店",
+        "description": "Izakaya restaurant",
+        "emoji": "🍢",
+        "day": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.74699824772, 35.6679755671656]
+      },
+      "properties": {
+        "name": "TOKYO NODE DINING",
+        "japanese_name": "",
+        "description": "Restaurant",
+        "emoji": "🍽️",
+        "day": 4,
+        "notes": "https://www.tokyonode.jp/assets/dining/dining_menu_261121.pdf",
+        "notes_label": "Menu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.74564847609946, 35.662885205795504]
+      },
+      "properties": {
+        "name": "FAMIMA FLAGSHIP STORE",
+        "japanese_name": "FAMIMA PARK AZABUDAI",
+        "description": "Convenience store",
+        "emoji": "🏪",
+        "day": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.74178848024422, 35.66155006193412]
+      },
+      "properties": {
+        "name": "Azabudai Hills - Sky Room Café&Bar",
+        "japanese_name": "",
+        "description": "Shopping mall",
+        "emoji": "🏙️",
+        "day": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.74557237284745, 35.6587722515231]
+      },
+      "properties": {
+        "name": "Tokyo Tower",
+        "japanese_name": "",
+        "description": "Landmark",
+        "emoji": "🗼",
+        "day": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.69278098263138, 35.68988983210754]
+      },
+      "properties": {
+        "name": "Tokyo Night & Light",
+        "japanese_name": "",
+        "description": "Tourist attraction",
+        "emoji": "⚡️",
+        "day": 4,
+        "notes": "https://tokyoprojectionmappingproject.jp/en/",
+        "notes_label": "Timetable"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.73818493817527, 35.7523658601929]
+      },
+      "properties": {
+        "name": "Ōji Station",
+        "japanese_name": "王子駅",
+        "description": "Train Station",
+        "emoji": "🚅",
+        "day": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.73818493817527, 35.7523658601929]
+      },
+      "properties": {
+        "name": "Mitsui Garden Hotel Ueno",
+        "japanese_name": "三井ガーデンホテル上野",
+        "description": "Hotel",
+        "emoji": "🏨",
+        "day": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.76426818212042, 35.67676901833866]
+      },
+      "properties": {
+        "name": "Tokyo International Forum",
+        "japanese_name": "東京国際フォーラム",
+        "description": "Convention Center",
+        "emoji": "🏛️",
+        "day": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.77066680539292, 35.68151024942501]
+      },
+      "properties": {
+        "name": "TOKYO KAI",
+        "japanese_name": "東京界",
+        "description": "Food court",
+        "emoji": "🍣",
+        "day": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ 139.70277733422944, 35.670142368441155]
+      },
+      "properties": {
+        "name": "Harajuku Station",
+        "japanese_name": "原宿",
+        "description": "Train Station",
+        "emoji": "🚅",
+        "day": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.70277733422944, 35.670142368441155]
+      },
+      "properties": {
+        "name": "Eggs 'n Things Harajuku Store",
+        "japanese_name": "",
+        "description": "Restaurant",
+        "emoji": "🍳",
+        "day": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.70277733422944, 35.670142368441155]
+      },
+      "properties": {
+        "name": "Yoyogi Park",
+        "japanese_name": "",
+        "description": "Park",
+        "emoji": "🌳",
+        "day": 5,
+        "notes":"7PM Reservation"
+      }
     }
   ]
 }
